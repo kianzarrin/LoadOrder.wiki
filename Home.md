@@ -1,5 +1,8 @@
 Welcome to the LoadOrder wiki!
 
+Loading the game with LOM enabled will automatically sort mods in a deterministic manner (independent of sub order) that will put harmony first.
+This default load order solves load-order related bugs and minimizes the loading speed for most cases.
+
 # Requiremntrs:
 
  - Patch loader
@@ -31,5 +34,16 @@ command-line options are case-sensitive. it's recommended to put them last.
 
 # Tool
 
-Tool is located at `ModFolder\Tool\LoadOrderTool.exe`
+Tool is located at `ModFolder\Tool\LoadOrderTool.exe`.
+
+Note: tool not necessary if you just want to load the game using harmony-first order. this happens automatically without the tool.
+
+Note: you might need to run CS once with LOM mod enabled so that the paths are cached. This also caches name/description/tags/author for all mods/assets.
+
+The tool has the following features:
+- exclude mod/assets (they will not appear in CS content manager). this is like Unsubbing from mod/assets without that need to resub later.
+- enable/disable mods (much faster than doing it in CS content manager :) ).
+- set load order manually (just change the number in the index/order column).
+- export/import your settings to profiles.
+- ...
 
