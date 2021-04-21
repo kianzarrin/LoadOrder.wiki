@@ -49,8 +49,10 @@ The tool has the following features:
 
 **Important Information to fix several loading issues regarding to More Vehicles Mod**
 
-Click _Sort by Harmony_ button
-Change _More Vehicles_ mod ID to **1**
-Change _Node Controller_ mod ID to **2**
-Change _Traffic Manager President Edition_ mod ID to **3**
+1. * Click _Sort by Harmony_ button
+2. * Change _More Vehicles_ mod ID to **1**
+3. * Change _Node Controller_ mod ID to **2**
+4. * Change _Traffic Manager President Edition_ mod ID to **3**
+5. * Click _Save to game_
+6. * Start game as usual
 
