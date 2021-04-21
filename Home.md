@@ -3,7 +3,7 @@ Welcome to the LoadOrder wiki!
 Loading the game with LOM enabled will automatically sort mods in a deterministic manner (independent of sub order) that will put harmony first.
 This default load order solves load-order related bugs and minimizes the loading speed for most cases.
 
-# Requiremntrs:
+# Requirements:
 
  - Patch loader
  - Harmony
@@ -17,7 +17,7 @@ command-line options are case-sensitive. it's recommended to put them last.
 -poke: Breadth-first-load. Poke mods to find out load order issues.
 -sman: Ignore CS completely and go straight into Subscription manager.
 
-#### Auto lunch:
+#### Auto launch:
 -newGame => start a random new game (good for testing new mods on empty maps if you are too lazy to type map name)
 --newGame=mapName => load a game from this map
 --newGame="Path\To\Map.crp" => load  game from this file
@@ -46,4 +46,11 @@ The tool has the following features:
 - set load order manually (just change the number in the index/order column).
 - export/import your settings to profiles.
 - ...
+
+**Important Information to fix several loading issues regarding to More Vehicles Mod**
+
+Click _Sort by Harmony_ button
+Change _More Vehicles_ mod ID to **1**
+Change _Node Controller_ mod ID to **2**
+Change _Traffic Manager President Edition_ mod ID to **3**
 
