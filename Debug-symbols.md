@@ -41,48 +41,5 @@ convert pdb2mdb in your post build script:
     ...
 ```
 
-## Example post-build scripts for pdb2mdb:
-### New SDK format
-```
-  <Target Name="DeployToModDirectory" AfterTargets="Build">
-    <GetAssemblyIdentity AssemblyFiles="$(TargetPath)">
-      <Output TaskParameter="Assemblies" ItemName="Targets" />
-    </GetAssemblyIdentity>
-    <PropertyGroup>
-      <DeployDir>$(LOCALAPPDATA)\Colossal Order\Cities_Skylines\Addons\Mods\$(ProjectName)\</DeployDir>
-      <UnityPath>$(MSBuildExtensionsPath64)\..\Unity\</UnityPath>
-      <UnityPath Condition="! Exists ('$(UnityPath)')">..\Unity\</UnityPath>
-      <MonoDir>$(UnityPath)Editor\Data\MonoBleedingEdge\</MonoDir>
-    </PropertyGroup>
-    <ItemGroup>
-      <AuxilaryFiles Include="$(TargetDir)**/*.*" Exclude="$(TargetPath);$(TargetDir)*.pdb" />
-      <VersionNumber Include="@(Targets->'%(Version)')" />
-    </ItemGroup>
-    <Delete Files="$(TargetPath).mdb" />
-    <Exec Command="&quot;$(MonoDir)bin\mono.exe&quot; &quot;$(MonoDir)lib\mono\4.5\pdb2mdb.exe&quot; &quot;$(TargetPath)&quot;" />
-    <Copy SourceFiles="$(TargetPath).mdb" DestinationFolder="$(DeployDir)" />
-    <Copy SourceFiles="@(AuxilaryFiles)" DestinationFolder="$(DeployDir)" />
-    <!-- <Message Importance="high" Text="Deleting $(DeployDir)$(TargetFileName)" /> -->
-    <Delete Files="$(DeployDir)$(TargetFileName)" />
-    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(DeployDir)" />
-    <Message Importance="high" Text="AssemblyVersion= @(VersionNumber)" />
-  </Target>
-```
-
-### Old format
-```bash
-mkdir "%LOCALAPPDATA%\Colossal Order\Cities_Skylines\Addons\Mods\$(ProjectName)"
-del "%LOCALAPPDATA%\Colossal Order\Cities_Skylines\Addons\Mods\$(ProjectName)"\$(TargetFileName)"
-xcopy /y "$(TargetPath)" "%LOCALAPPDATA%\Colossal Order\Cities_Skylines\Addons\Mods\$(ProjectName)"
-xcopy /y "$(TargetDir)MoveItIntegration.dll" "%LOCALAPPDATA%\Colossal Order\Cities_Skylines\Addons\Mods\$(ProjectName)"
-
-set "UNITY_PATH=$(MSBuildExtensionsPath64)\..\Unity"
-IF not EXIST "%UNITY_PATH% " set "UNITY_PATH=$(SolutionDir)Unity"
-set "MONODIR=%UNITY_PATH%\Editor\Data\MonoBleedingEdge\"
-echo MONODIR is %MONODIR%
-"%MONODIR%\bin\mono.exe" "%MONODIR%\lib\mono\4.5\pdb2mdb.exe" "$(TargetPath)"
-IF EXIST "$(TargetPath).mdb" xcopy /y "$(TargetPath).mdb" "%LOCALAPPDATA%\Colossal Order\Cities_Skylines\Addons\Mods\$(ProjectName)"
-```
-
 
 
