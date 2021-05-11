@@ -8,7 +8,7 @@ Exception: test kian exception
   at NetworkDetective.NetworkDetectiveMod.OnEnabled () [0x00001] in C:\Users\dell\source\repos\NetworkDetective\NetowrkDetective\NetworkDetectiveMod.cs:50 
 ```
 
-Load order tool V0.4.4+ ( [github](https://github.com/kianzarrin/LoadOrder/releases) | [steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2448824112) ) is able to launch the game in debug mode (uses debug mono and patches CO to load symbols).
+To do this Load order tool V0.4.4+ ( [github](https://github.com/kianzarrin/LoadOrder/releases) | [steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2448824112) ) can launch the game in debug mode (uses debug mono and patches CO to load symbols).
 
 ![image](https://user-images.githubusercontent.com/26344691/117887599-a6ad4800-b2b9-11eb-9f30-9284afd827f5.png)
 
