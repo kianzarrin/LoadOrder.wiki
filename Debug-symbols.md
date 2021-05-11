@@ -36,7 +36,7 @@ convert pdb2mdb in your post build script:
 ```xml
   <Target Name="DeployToModDirectory" AfterTargets="Build">
     <Delete Files="$(TargetPath).mdb" />
-    <Exec Command=' "$(PkgMono_Unofficial_pdb2mdb)\tools\pdb2mdb.exe\" "$(TargetPath)" ' />   
+    <Exec Command=' "$(PkgMono_Unofficial_pdb2mdb)\tools\pdb2mdb.exe" "$(TargetPath)" ' />   
     <Copy SourceFiles="$(TargetPath).mdb" DestinationFolder="$(DeployDir)" />
     ...
 ```
