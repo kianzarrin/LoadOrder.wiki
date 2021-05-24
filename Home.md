@@ -7,6 +7,7 @@ This default load order solves load-order related bugs and minimizes the loading
 
  - Patch loader
  - Harmony
+ - [.netcore3.1+ sdk](https://dotnet.microsoft.com/download)
 
 # command line options:
 
