@@ -1,4 +1,4 @@
-The following instructions can help to avoid steam launcher/popups:
+The following instructions can help to bypass paradox launcher and steam popups:
 
 # 1- Add CS to path
 
