@@ -22,8 +22,10 @@ Tool is located at `ModFolder\Tool\LoadOrderTool.exe`.
 - exclude mod/assets (they will not appear in CS content manager). this is like Unsubbing from mod/assets without that need to resub later.
 - enable/disable mods (much faster than doing it in CS content manager :) ).
 - set load order manually (just change the number in the index/order column).
-- export/import your settings to profiles.
+- export/import your settings to profiles. (profiles can be shared between ppl)
+- mass subscribe to missing Workshop items.
 - launcher that can go directly to game/editor.
+
 - ...
 
 
