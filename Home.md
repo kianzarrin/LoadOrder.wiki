@@ -13,13 +13,12 @@ This default load order solves load-order related bugs and minimizes the loading
 
 Tool is located at `ModFolder\Tool\LoadOrderTool.exe`.
 
-**Note: **tool is not necessary if you just want to load the game using harmony-first order. this happens automatically without the tool.
+### Notes:
+- tool is not necessary if you just want to load the game using harmony-first order. this happens automatically without the tool.
+- you might need to run CS once with LOM mod enabled so that the paths are cached. This also caches name/description/tags/author for all mods/assets.
+- follow [these instructions](https://github.com/kianzarrin/LoadOrder/wiki/skip-paradox-launcher) to hide popups
 
-**Note: **you might need to run CS once with LOM mod enabled so that the paths are cached. This also caches name/description/tags/author for all mods/assets.
-
-**Note: ** follow [these instructions](https://github.com/kianzarrin/LoadOrder/wiki/skip-paradox-launcher) to hide popups
-
-The tool has the following features:
+### Features:
 - exclude mod/assets (they will not appear in CS content manager). this is like Unsubbing from mod/assets without that need to resub later.
 - enable/disable mods (much faster than doing it in CS content manager :) ).
 - set load order manually (just change the number in the index/order column).
