@@ -9,9 +9,8 @@ The following instructions can help to bypass paradox launcher and steam popups:
 ![image](https://user-images.githubusercontent.com/26344691/120455523-83982480-c39d-11eb-986b-5e0736afb9a9.png)
 
 # 2- set steam launch options
-open steam library -> right click on Cities Skylines -> click properties -> set launch options to :
+open steam library -> right click on Cities Skylines -> click properties -> set launch options to (please replace the path above to path you YOUR Cities.exe):
 ```
-Cities %command%
+"C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities.exe" %command%
 ```
-
-![image](https://user-images.githubusercontent.com/26344691/120456060-edb0c980-c39d-11eb-84b9-0ada39ea6115.png)
+![image](https://user-images.githubusercontent.com/26344691/122636461-118c4300-d0f2-11eb-861d-71a71aef4e04.png)
