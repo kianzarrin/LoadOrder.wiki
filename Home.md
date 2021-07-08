@@ -25,6 +25,7 @@ Tool is located at `ModFolder\Tool\LoadOrderTool.exe`.
 - export/import your settings to profiles. (profiles can be shared between ppl)
 - mass subscribe to missing Workshop items.
 - launcher that can go directly to game/editor.
+- right-click on item to go to folder/WS-page.
 - ...
 
 
