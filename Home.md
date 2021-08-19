@@ -7,7 +7,7 @@ This default load order solves load-order related bugs and minimizes the loading
 
  - Patch loader
  - Harmony
- - [.netcore3.1+ runtime](https://dotnet.microsoft.com/download) (for tool only)
+ - (required for tool only) [.NET Desktop Runtime 3.1+](https://dotnet.microsoft.com/download/dotnet/3.1/runtime) : choose "Run Desktop Apps"
 
 # Tool
 
