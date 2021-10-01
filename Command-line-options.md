@@ -6,6 +6,7 @@ command-line options are case-sensitive. it's recommended to put them last.
 -poke: Breadth-first-load. Poke mods to find out load order issues.
 -sman: Ignore CS completely and go straight into Subscription manager.
 -subscribe or --subscribe="path\to\file" : subscribe to all items in a file with ";" separated list of WS ids.
+-unsubscribe or --unsubscribe="path\to\file" : unsubscribe from all items in a file with ";" separated list of WS ids.
 
 #### Auto launch:
 -newGame => start a random new game (good for testing new mods on empty maps if you are too lazy to type map name)
