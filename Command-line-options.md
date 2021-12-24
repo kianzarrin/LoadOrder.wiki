@@ -20,7 +20,6 @@ command-line options are case-sensitive. it's recommended to put them last.
 -save/--save= is same as -loadSave --loadSave=
 
 -LHT (left hand drive)
--LSM => LSM in asset editor
 -loadAsset => asset editor.
 -newAsset =>
 ```
