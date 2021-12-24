@@ -21,5 +21,5 @@ command-line options are case-sensitive. it's recommended to put them last.
 
 -LHT (left hand drive)
 -loadAsset => asset editor.
--newAsset =>
+-newAsset => asset editor with new asset
 ```
