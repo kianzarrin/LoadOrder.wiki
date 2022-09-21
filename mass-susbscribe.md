@@ -7,4 +7,5 @@ this is a feature of Load Order tool to help subscribe to all missing assets. To
 
 3- you can type in a list of workshop ids manually to subscribe to all assets/mods.
 
-
+4- you can get the list of items by copying the from save file like this
+![image](https://user-images.githubusercontent.com/26344691/191480829-6af1523d-5365-424a-8718-8a8fc8fe4f32.png)
