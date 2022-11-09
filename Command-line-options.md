@@ -2,8 +2,6 @@ There is a GUI for these command-line options in the tool.
 command-line options are case-sensitive. it's recommended to put them last.
 ```
 -noAssets: does not load any custom assets including local assets.
--phased: Depth-first-load. load mods in a phased manner: load dlls -> GetExportedTypes -> Instantiate UserMods -> OnEnable (each phase is performed for all mods before moving to the next phase). this can help to solve load order issues.
--poke: Breadth-first-load. Poke mods to find out load order issues.
 -sman: Ignore CS completely and go straight into Subscription manager.
 -subscribe or --subscribe="path\to\file" : subscribe to all items in a file with ";" separated list of WS ids.
 -unsubscribe or --unsubscribe="path\to\file" : unsubscribe from all items in a file with ";" separated list of WS ids.
